@@ -6,3 +6,5 @@ function greet(name) {
 }
 
 console.log(greet("Git 사용자"));
+
+console.log('실수3: ammend 후 push하지 않는 실수')
